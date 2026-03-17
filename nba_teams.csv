@@ -1,0 +1,46 @@
+team_id,full_name,city,conference,division,abbreviation
+1,Atlanta Hawks,Atlanta,East,Southeast,ATL
+2,Boston Celtics,Boston,East,Atlantic,BOS
+3,Brooklyn Nets,Brooklyn,East,Atlantic,BKN
+4,Charlotte Hornets,Charlotte,East,Southeast,CHA
+5,Chicago Bulls,Chicago,East,Central,CHI
+6,Cleveland Cavaliers,Cleveland,East,Central,CLE
+7,Dallas Mavericks,Dallas,West,Southwest,DAL
+8,Denver Nuggets,Denver,West,Northwest,DEN
+9,Detroit Pistons,Detroit,East,Central,DET
+10,Golden State Warriors,Golden State,West,Pacific,GSW
+11,Houston Rockets,Houston,West,Southwest,HOU
+12,Indiana Pacers,Indiana,East,Central,IND
+13,LA Clippers,LA,West,Pacific,LAC
+14,Los Angeles Lakers,Los Angeles,West,Pacific,LAL
+15,Memphis Grizzlies,Memphis,West,Southwest,MEM
+16,Miami Heat,Miami,East,Southeast,MIA
+17,Milwaukee Bucks,Milwaukee,East,Central,MIL
+18,Minnesota Timberwolves,Minnesota,West,Northwest,MIN
+19,New Orleans Pelicans,New Orleans,West,Southwest,NOP
+20,New York Knicks,New York,East,Atlantic,NYK
+21,Oklahoma City Thunder,Oklahoma City,West,Northwest,OKC
+22,Orlando Magic,Orlando,East,Southeast,ORL
+23,Philadelphia 76ers,Philadelphia,East,Atlantic,PHI
+24,Phoenix Suns,Phoenix,West,Pacific,PHX
+25,Portland Trail Blazers,Portland,West,Northwest,POR
+26,Sacramento Kings,Sacramento,West,Pacific,SAC
+27,San Antonio Spurs,San Antonio,West,Southwest,SAS
+28,Toronto Raptors,Toronto,East,Atlantic,TOR
+29,Utah Jazz,Utah,West,Northwest,UTA
+30,Washington Wizards,Washington,East,Southeast,WAS
+37,Chicago Stags,,    ,,CHS
+38,St. Louis Bombers,,    ,,BOM
+39,Cleveland Rebels,,    ,,CLR
+40,Detroit Falcons,,    ,,DEF
+41,Toronto Huskies,,    ,,HUS
+42,Washington Capitols,,    ,,WAS
+43,Providence Steamrollers,,    ,,PRO
+44,Pittsburgh Ironmen,,    ,,PIT
+45,Baltimore Bullets,,    ,,BAL
+46,Indianapolis Jets,,    ,,JET
+47,Anderson Packers,,    ,,AND
+48,Waterloo Hawks,,    ,,WAT
+49,Indianapolis Olympians,,    ,,INO
+50,Denver Nuggets,,    ,,DN
+51,Sheboygan Redskins,,    ,,SHE

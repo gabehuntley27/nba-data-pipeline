@@ -1,0 +1,26 @@
+player_id,first_name,last_name,position,team_id,team_name
+['id'],Alex,Abrines,G,21,Oklahoma City Thunder
+['id'],Jaylen,Adams,G,1,Atlanta Hawks
+['id'],Steven,Adams,C,11,Houston Rockets
+['id'],Bam,Adebayo,C-F,16,Miami Heat
+['id'],DeVaughn,Akoon-Purcell,G-F,8,Denver Nuggets
+['id'],LaMarcus,Aldridge,F,3,Brooklyn Nets
+['id'],Rawle,Alkins,G,5,Chicago Bulls
+['id'],Grayson,Allen,G,24,Phoenix Suns
+['id'],Jarrett,Allen,C,6,Cleveland Cavaliers
+['id'],Al-Farouq,Aminu,F,25,Portland Trail Blazers
+['id'],Justin,Anderson,G-F,12,Indiana Pacers
+['id'],Kyle,Anderson,F,18,Minnesota Timberwolves
+['id'],Ryan,Anderson,F,19,New Orleans Pelicans
+['id'],Ike,Anigbogu,C,12,Indiana Pacers
+['id'],Giannis,Antetokounmpo,F,17,Milwaukee Bucks
+['id'],Kostas,Antetokounmpo,F,5,Chicago Bulls
+['id'],Carmelo,Anthony,F,14,Los Angeles Lakers
+['id'],OG,Anunoby,F,20,New York Knicks
+['id'],Ryan,Arcidiacono,G,20,New York Knicks
+['id'],Trevor,Ariza,F,14,Los Angeles Lakers
+['id'],D.J.,Augustin,G,14,Los Angeles Lakers
+['id'],Deandre,Ayton,C,14,Los Angeles Lakers
+['id'],Dwayne,Bacon,G-F,14,Los Angeles Lakers
+['id'],Marvin,Bagley III,F,7,Dallas Mavericks
+['id'],Ron,Baker,G,20,New York Knicks

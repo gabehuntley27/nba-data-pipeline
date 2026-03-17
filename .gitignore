@@ -1,0 +1,5 @@
+.env
+__pycache__/
+*.pyc
+nba_data.db
+pipeline.log
