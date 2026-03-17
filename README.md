@@ -2,11 +2,11 @@
 
 This project is a full data pipeline that pulls NBA data from an API, processes it, stores it in a database, and runs SQL queries.
 
-## 🚀 Pipeline Flow
+##  Pipeline Flow
 
 API → Python → CSV → SQLite → SQL Query
 
-## 📁 Project Files
+##  Project Files
 
 - `teams.py` → pulls NBA team data
 - `players.py` → pulls NBA player data
